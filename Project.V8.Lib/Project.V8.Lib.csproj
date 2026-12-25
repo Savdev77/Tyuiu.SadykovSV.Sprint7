@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net8.0</TargetFramework><RootNamespace>Tyuiu.SadykovSV.Sprint7.Project.V8.Lib</RootNamespace><AssemblyName>Tyuiu.SadykovSV.Sprint7.Project.V8.Lib</AssemblyName><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup></Project>
